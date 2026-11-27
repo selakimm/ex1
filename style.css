@@ -1,0 +1,33 @@
+body {
+    margin: 0px;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    border-color: black;
+    border-style: solid;
+    position: absolute;
+}
+
+.box1 {
+    padding: 20px;
+    border-width: 10px;
+    background-color: cadetblue;
+}
+
+.box2 {
+    top: 260px;
+    left: 260px;
+    border-width: 20px 10px;
+    background-color: gold;
+}
+
+.box3 {
+    background-color: indianred;
+    border-width: 10px;
+    top: 500px;
+    left: 40px;
+}
+
+
